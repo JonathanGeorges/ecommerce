@@ -1,0 +1,140 @@
+/* En tête bloc produits yo */
+.section-tete {
+    background-color: #e25822;
+    color: var(--white);
+    padding: 10px 15px;
+    border-radius: var(--radius) var(--radius) 0 0;
+    font-size: 15px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-tete a {
+    color: var(--white);
+    font-size: 12px;
+    font-weight: normal;
+    text-decoration: underline;
+}
+
+.section-tete-dark {
+    background-color: var(--dark);
+
+}
+
+.produit-grille {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    background-color: var(--white);
+    border-radius: 0 0 var(--radius) var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+    padding: 10px;
+    gap: 10px;
+}
+
+.catalog-grille {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+}
+/* Grille ak carte produits yo */
+.produit-card {
+    padding: 10px;
+    border-right: 1px solid #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.produit-card:last-child {
+
+    border-right: none;
+}
+
+.produit-badge {
+    background-color: #fef3e6;
+    color: var(--primary);
+    font-size: 10px;
+    font-weight: bold;
+    padding: 2px 5px;
+    border-radius: 2px;
+    align-self: flex-start;
+    margin-bottom: 5px;
+}
+
+.produit-img {
+    height: 180px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.produit-img img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.produit-nom {
+
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--dark);
+    height: 32px;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+
+.produit-prix {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.produit-old-prix {
+    font-size: 10px;
+    color: var(--gray-text);
+    text-decoration: line-through;
+    margin-left: 4px;
+}
+
+.produit-note {
+    font-size: 10px;
+    color: #ffc107;
+    margin: 4px 0;
+}
+
+.btn-add-cart {
+
+    display: block;
+    background-color: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 6px 0;
+    border-radius: var(--radius);
+    font-weight: bold;
+    font-size: 11px;
+}
+
+/* Ajustement element anndan yo */
+
+@media screen and (max-width: 992px) {
+    .produit-grille {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .produit-card:nth-child(4), .produit-card:nth-child(5) {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .produit-grille {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .produit-card:nth-child(4) {
+        display: flex;
+    }
+}

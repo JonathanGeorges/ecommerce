@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez-nous | Jumia Haïti</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="css/internes.css">
+</head>
+<body>
+
+    <div class="banniere">
+        <div class="cont banniere-flex">
+            <div>⚡ Bienvenue sur Jumia Haïti - Vente en ligne N°1</div>
+            <div>
+                <a href="contact.html">Aide & Support</a>
+                <a href="apropos.html">À Propos</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="tete">
+
+        <div class="cont">
+            <div class="tete-cont">
+                <a href="index.html" class="logo">JUMIA<span>.ht</span></a>
+
+                <form class="recherche-f" action="#" method="get">
+                    <input type="text" placeholder="Chercher un produit, marque..." required>
+                    <button type="submit">Rechercher</button>
+                </form>
+
+                <div class="utilisateur">
+                    <a href="connexion.html">👤 Connexion</a>
+                    <a href="panier.html" class="text-primary">🛒 Panier (0)</a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="premier-nav">
+
+            <div class="cont">
+                <input type="checkbox" id="menu-telephone">
+                <label for="menu-telephone" class="menu-label">☰ Menu & Catégories</label>
+
+                <ul class="nav-menu">
+                    <li class="nav-element"><a href="index.html">Accueil</a></li>
+
+                    <li class="nav-element">
+                        <label for="sub-telephone">Nos Produits ▼</label>
+                        <input type="checkbox" id="sub-telephone" class="submenu">
+                        <ul class="deroulant">
+                            <li><a href="produits.html">Tous les produits</a></li>
+                            <li><a href="electronique.html">📱 Électronique</a></li>
+                            <li><a href="mode.html">👗 Mode Homme & Femme</a></li>
+                            <li><a href="maison.html">🏠 Maison & Électroménager</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-element"><a href="apropos.html">À Propos</a></li>
+                    <li class="nav-element"><a href="galerie.html">Galerie</a></li>
+                    <li class="nav-element"><a href="avis.html">Avis Clients</a></li>
+                    <li class="nav-element"><a href="blog.html">Blog</a></li>
+                    <li class="nav-element"><a href="faq.html">FAQ</a></li>
+                    <li class="nav-element"><a href="contact.html" class="text-primary">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="cont">
+        
+        <div class="page-tete">
+            <h1 class="page-titre">Contactez le Service Client</h1>
+            <p class="page-sub">Une question sur une commande ou un produit ? Envoyez-nous un message.</p>
+        </div>
+
+
+        <section class="sur-section">
+            <div class="values-grille">
+                
+                <div class="value-card">
+                    <div class="value-icon"> <img src="images/adresse.png" alt="Notre Adresse"> </div>
+                    <h3>Notre Adresse</h3>
+                    <p>Delmas, Port-au-Prince, Haïti</p>
+                    <p>UNASMOH - FASPI</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon"> <img src="images/phone.png" alt="Téléphone"> </div>
+                    <h3>Téléphone</h3>
+                    <p>+509 3000-0000</p>
+                    <p>Lun - Sam : 8h00 - 18h00</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon"> <img src="images/mail.png" alt="Notre Adresse"> </div>
+                    <h3>E-mail</h3>
+                    <p>support@jumia.ht</p>
+                    <p>Réponse sous 24h</p>
+                </div>
+
+            </div>
+
+
+            <div class="academie">
+                <h2 class="sur-sub">Formulaire de Message</h2>
+                <form action="#" method="post" style="margin-top: 15px;">
+                    
+                    <div style="margin-bottom: 12px;">
+                        <label for="nom" style="display: block; font-weight: bold; margin-bottom: 5px;">Nom complet :</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom et prénom" required style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+                    </div>
+
+                    <div style="margin-bottom: 12px;">
+                        <label for="email" style="display: block; font-weight: bold; margin-bottom: 5px;">Adresse E-mail :</label>
+                        <input type="email" id="email" name="email" placeholder="votre.email@example.com" required style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+
+                    </div>
+
+                    <div style="margin-bottom: 12px;">
+                        <label for="sujet" style="display: block; font-weight: bold; margin-bottom: 5px;">Sujet :</label>
+                        <input type="text" id="sujet" name="sujet" placeholder="Motif de votre message" required style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+                    </div>
+
+                    <div style="margin-bottom: 15px;">
+                        <label for="message" style="display: block; font-weight: bold; margin-bottom: 5px;">Message :</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Écrivez votre message ici..." required style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; font-family: inherit;"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-cta" style="border: none; cursor: pointer; background-color: var(--primary); color: white;">Envoyer le message</button>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="cont">
+            <div class="footer-colonne">
+                <div class="footer-col">
+                    <h4>Service Client</h4>
+                    <ul>
+                        <li><a href="contact.html">Centre d'aide</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Retours</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>À Propos</h4>
+                    <ul>
+                        <li><a href="apropos.html">Qui sommes-nous ?</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+
+                        <li><a href="avis.html">Avis clients</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Catégories</h4>
+                    <ul>
+                        <li><a href="electronique.html">Électronique</a></li>
+                        <li><a href="mode.html">Mode</a></li>
+                        <li><a href="maison.html">Maison</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p class="footer-desc">Restez informé de nos réductions :</p>
+                    <form class="lettre" action="#" method="get">
+                        <input type="email" placeholder="Votre e-mail" required>
+                        <button type="submit">OK</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="cont">
+                <p>&copy; 2026 Jumia Haïti — Projet Académique HTML5/CSS3 | FASPI - UNASMOH </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
